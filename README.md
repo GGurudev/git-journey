@@ -1,3 +1,2 @@
 # Git journey
-
-Conflict practice repository.
+Notes from my git practice.
